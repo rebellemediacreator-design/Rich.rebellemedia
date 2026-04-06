@@ -365,7 +365,7 @@ footer{background:#050405;border-top:1px solid var(--border);text-align:center;p
     <a href="https://rebellemedia.de" target="_blank" rel="noopener">Studio</a>
     <a href="https://proof.rebellemedia.de" target="_blank" rel="noopener">Portfolio</a>
     <a href="https://quiet.rebellemedia.de" target="_blank" rel="noopener">Quiet</a>
-    <a href="/cdn-cgi/l/email-protection#abd9cec9cec7c7ce85c6cecfc2ca85c8d9cecadfc4d9ebccc6cac2c785c8c4c6">Mail</a>
+    <a href="/cdn-cgi/l/email-protection#53213631363f3f367d3e36373a327d30213632273c2113343e323a3f7d303c3e">Mail</a>
   </div>
   <p style="font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(237,230,214,.18)">© RE:BELLE™ Media — Kein Content. Eine Handschrift.</p>
 </footer>
@@ -395,4 +395,10 @@ document.getElementById('cf').addEventListener('submit',async e=>{
         message:(document.getElementById('fl').value?'Link: '+document.getElementById('fl').value+'\n':'')+document.getElementById('fm').value,
       }),
     });
-  }catch(e
+  }catch(err){console.warn(err);}
+  document.getElementById('cf').style.display='none';
+  document.getElementById('ok').style.display='block';
+});
+</script>
+</body>
+</html>
